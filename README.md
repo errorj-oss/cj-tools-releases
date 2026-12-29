@@ -1,20 +1,23 @@
 # CJ Tools
 
-English | [简体中文](README.zh-CN.md)
+**Simple tools. Smarter workflows.**
 
-A collection of lightweight productivity tools for Windows and macOS. This repository is a distribution channel for compiled application packages, release notes and checksums. Application source code and license-signing materials are not published here.
+Lightweight desktop utilities for Windows and macOS, designed for everyday productivity.
 
-## Downloads
+[Chinese editions](README.zh-CN.md)
 
-English-language packages will be added to [GitHub Releases](https://github.com/errorj-oss/cj-tools-releases/releases) after validation. The current Chinese-language packages can be downloaded directly from [简体中文 / Chinese Downloads](README.zh-CN.md) or [GitHub Releases](https://github.com/errorj-oss/cj-tools-releases/releases).
+## English editions
 
-| Tool | What it does |
-|---|---|
-| CJ Bid Checker | Review Chinese tender documents and locate potential issues |
-| CJ Document Review | Review Chinese contract clauses and compare documents |
-| CJ Presentation Assistant | On-screen pointer, annotation, audio controls and screen recording |
-| CJ Print Assistant | Preview and print documents and images |
-| CJ Document Switcher | Switch among open documents using tabs |
-| CJ Document Formatter | Format DOCX documents using templates, tables and image settings |
+| Tool | What it does | Windows | macOS |
+| --- | --- | --- | --- |
+| **CJ Presentation Assistant** | Present with a screen pointer, live annotations, audio controls and screen recording. | Coming soon | Coming soon |
+| **CJ Print Assistant** | Preview, organize and print documents and images from one place. | Coming soon | Coming soon |
+| **CJ Document Switcher** | Quickly switch between open Office documents and PDFs with convenient tabs. | Coming soon | Coming soon |
 
-The tools primarily process documents locally. The tender and contract checks are designed for Chinese-language materials and do not constitute legal advice or foreign-law compliance checks.
+English-language downloads will appear here after testing. Each edition will have an English interface, English release notes and its own download links.
+
+## Privacy and licensing
+
+The tools process documents on your device. They use a five-day trial and a one-time, device-bound license rather than a subscription.
+
+This repository distributes application packages and release information, not application source code.
