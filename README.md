@@ -6,7 +6,7 @@ A collection of lightweight productivity tools for Windows and macOS. This repos
 
 ## Downloads
 
-English-language packages will be added to [GitHub Releases](https://github.com/errorj-oss/cj-tools-releases/releases) after validation. The currently published Chinese-language packages are available from the [official Gitee download page](https://gitee.com/cj-tools/releases).
+English-language packages will be added to [GitHub Releases](https://github.com/errorj-oss/cj-tools-releases/releases) after validation. The current Chinese-language packages can be downloaded directly from [简体中文 / Chinese Downloads](README.zh-CN.md) or [GitHub Releases](https://github.com/errorj-oss/cj-tools-releases/releases).
 
 | Tool | What it does |
 |---|---|
