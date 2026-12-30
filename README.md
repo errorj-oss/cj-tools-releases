@@ -25,7 +25,7 @@ Lightweight desktop utilities for Windows and macOS.
 - macOS: open the DMG and drag the app to Applications.
 - Windows: extract the ZIP and run.
 - Document Switcher: enable Accessibility on macOS.
-- Presentation Assistant: camera overlay and virtual backgrounds on Mac.
+- Presentation Assistant: full-screen, region and window recording on Windows and macOS. Camera options vary by system and recording mode.
 - Print Helper: standard DOCX files, including those saved by WPS.
 
 Try each tool free for five days, then purchase a one-time permanent license for one device. Your files are processed locally.
