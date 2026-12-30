@@ -2,22 +2,30 @@
 
 **Simple tools. Smarter workflows.**
 
-Lightweight desktop utilities for Windows and macOS, made for everyday productivity.
+Lightweight desktop utilities for Windows and macOS.
 
-[Chinese editions](README.zh-CN.md)
+[Chinese editions](./README.zh-CN.md)
 
 ## English editions
 
-| No. | Tool | Version | What it does | Windows | macOS |
-|:---:|---|:---:|---|---|---|
-| 01 | **Presentation Assistant** | 1.0.20 | Presentation pointer, live annotations, audio controls, screen recording and optional camera picture-in-picture. | [![Windows download](https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/errorj-oss/cj-tools-releases/releases/download/meeting-en-v1.0.20/presentationassistant_english_windows_v1.0.20.zip) | [![macOS download](https://img.shields.io/badge/macOS-Download-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/errorj-oss/cj-tools-releases/releases/download/meeting-en-v1.0.20/presentationassistant_english_macos_v1.0.20.dmg) |
-| 02 | **Print Helper** | 1.0.19 | Preview, organize and print multiple documents or images with A4, Letter and Legal paper sizes. | [![Windows download](https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/errorj-oss/cj-tools-releases/releases/download/print-en-v1.0.19/printhelper_english_windows_v1.0.19.zip) | [![macOS download](https://img.shields.io/badge/macOS-Download-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/errorj-oss/cj-tools-releases/releases/download/print-en-v1.0.19/printhelper_english_macos_v1.0.19.dmg) |
-| 03 | **Document Switcher** | 1.0.16 | Switch among supported Office documents and PDFs; choose tab position, theme and scope with a live setup preview. | [![Windows download](https://img.shields.io/badge/Windows-Download-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/errorj-oss/cj-tools-releases/releases/download/documentswitch-en-v1.0.16/DocumentSwitcher_Windows_EN_1.0.16.zip) | [![macOS download](https://img.shields.io/badge/macOS-Download-111827?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/errorj-oss/cj-tools-releases/releases/download/documentswitch-en-v1.0.16/DocumentSwitcher_macOS_English_v1.0.16.dmg) |
+| No. | Software | Version | Key features | Price | Windows | macOS |
+|:---:|---|:---:|---|:---:|:---:|:---:|
+| 01 | [Presentation Assistant](https://github.com/errorj-oss/cj-tools-releases/releases/tag/meeting-en-v1.0.23) | 1.0.23 | Present, annotate and record | $18 | [![Windows ZIP](./download-windows.svg)](https://github.com/errorj-oss/cj-tools-releases/releases/download/meeting-en-v1.0.23/presentationassistant_english_windows_v1.0.23.zip) | [![macOS DMG](./download-macos.svg)](https://github.com/errorj-oss/cj-tools-releases/releases/download/meeting-en-v1.0.23/presentationassistant_english_macos_v1.0.23.dmg) |
+| 02 | [Print Helper](https://github.com/errorj-oss/cj-tools-releases/releases/tag/print-en-v1.0.22) | 1.0.22 | Auto-fit, multi-image pages, ordered printing | $18 | [![Windows ZIP](./download-windows.svg)](https://github.com/errorj-oss/cj-tools-releases/releases/download/print-en-v1.0.22/printhelper_english_windows_v1.0.22.zip) | [![macOS DMG](./download-macos.svg)](https://github.com/errorj-oss/cj-tools-releases/releases/download/print-en-v1.0.22/printhelper_english_macos_v1.0.22.dmg) |
+| 03 | [Document Switcher](https://github.com/errorj-oss/cj-tools-releases/releases/tag/documentswitch-en-v1.0.27) | 1.0.27 | Office and PDF tabs, four-edge snapping | $18 | [![Windows ZIP](./download-windows.svg)](https://github.com/errorj-oss/cj-tools-releases/releases/download/documentswitch-en-v1.0.27/documentswitch_english_windows_v1.0.27.zip) | [![macOS DMG](./download-macos.svg)](https://github.com/errorj-oss/cj-tools-releases/releases/download/documentswitch-en-v1.0.27/documentswitch_english_macos_v1.0.27.dmg) |
 
-Open the DMG and drag the app to Applications. On Windows, extract the ZIP and run the application. The English editions have an independent signed update channel. Features depend on the operating system, available hardware, installed applications and permissions.
+## Highlights
 
-## Privacy and licensing
+- **Presentation Assistant:** device readiness and keep-awake mode, presentation pointer and drawing tools, full-screen or region recording, camera picture-in-picture where supported. macOS also offers single-window recording and customizable text intros; those two options are not included on Windows in this release.
+- **Print Helper:** fit to paper, drag and proportionally scale images with edge snapping, arrange multiple images on one sheet, choose collated or page-by-page printing.
+- **Document Switcher:** supported Word, Excel, PowerPoint and PDF windows in one tab bar, filter by type, color-coded labels, drag-to-reorder, adjustable widths and full-name hover tooltips. Drag freely, snap to any of four edges or hide at the edge. Group closing follows the selected scope.
 
-The tools process your files locally. Try each tool free for five days, with a one-time device-bound license rather than a subscription. For licensing and technical support, email error.j@gmail.com.
+## Getting started
 
-This repository distributes application packages, release notes and checksums, not application source code.
+On macOS, open the DMG and drag the app to Applications. On Windows, extract the ZIP and run. Recording and printing capabilities depend on operating system, hardware and permissions. macOS Document Switcher may need Accessibility permission. Native WPS formats and WPS application tabs are not supported.
+
+Try each tool free for five days. The price is a one-time permanent license for one device, not a subscription. Checkout is not yet open. Your documents are processed locally.
+
+Contact error.j@gmail.com for licensing and technical support.
+
+This repository distributes application packages and release notes, not application source code.
